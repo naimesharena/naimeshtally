@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build artifacts
+build/
+dist/
+.venv/
+venv/
+*.whl
+*.tar.gz
+
+# Local data (never commit companion databases or logs)
+dev-data/
+data/
+logs/
+*.db
+*.db-journal
