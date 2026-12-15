@@ -1,0 +1,2440 @@
+[
+  {
+    "file": "naimeshtally.exe",
+    "sha256": "d688f8b63c04a2b7b67eebe5bb4258ba372bba97683b2d7b11bcea456e7d7be6",
+    "bytes": 18477248,
+    "dos_magic": "MZ",
+    "e_lfanew": 360,
+    "pe_signature": "50450000",
+    "machine": "0x8664",
+    "pe64": true,
+    "subsystem": 2,
+    "entry_rva": 50181647,
+    "image_base": "0x140000000",
+    "linker": "14.35",
+    "timestamp": 1790851887,
+    "coff_symbols": {
+      "pointer": 0,
+      "count": 0
+    },
+    "optional": {
+      "magic": "0x20b",
+      "size": 240,
+      "section_alignment": 4096,
+      "file_alignment": 512,
+      "size_of_image": 50352128,
+      "size_of_headers": 1024,
+      "dll_characteristics": "0x8160",
+      "number_of_rva_and_sizes": 16
+    },
+    "directories": [
+      {
+        "rva": 38965624,
+        "size": 7468
+      },
+      {
+        "rva": 38760184,
+        "size": 520
+      },
+      {
+        "rva": 50323456,
+        "size": 27832
+      },
+      {
+        "rva": 33828864,
+        "size": 863616
+      },
+      {
+        "rva": 18466816,
+        "size": 10432
+      },
+      {
+        "rva": 50204672,
+        "size": 115984
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 39528880,
+        "size": 56
+      },
+      {
+        "rva": 50203904,
+        "size": 320
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 38379520,
+        "size": 464
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      }
+    ],
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 17215016,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x60000020",
+        "permissions": "XR-",
+        "entropy": null
+      },
+      {
+        "name": ".rdata",
+        "rva": 17219584,
+        "virtual_size": 6483734,
+        "raw_offset": 1024,
+        "raw_size": 6483968,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 4.815
+      },
+      {
+        "name": ".data",
+        "rva": 23703552,
+        "virtual_size": 10124228,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0xc0000040",
+        "permissions": "-RW",
+        "entropy": null
+      },
+      {
+        "name": ".pdata",
+        "rva": 33828864,
+        "virtual_size": 863616,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": null
+      },
+      {
+        "name": "_RDATA",
+        "rva": 34693120,
+        "virtual_size": 396,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": null
+      },
+      {
+        "name": ".vmp0",
+        "rva": 34697216,
+        "virtual_size": 3667324,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0xe0000060",
+        "permissions": "XRW",
+        "entropy": null
+      },
+      {
+        "name": ".vmp1",
+        "rva": 38367232,
+        "virtual_size": 11836992,
+        "raw_offset": 6484992,
+        "raw_size": 11837440,
+        "characteristics": "0xe0000060",
+        "permissions": "XRW",
+        "entropy": 7.94
+      },
+      {
+        "name": ".reloc",
+        "rva": 50204672,
+        "virtual_size": 115984,
+        "raw_offset": 18322432,
+        "raw_size": 116224,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.483
+      },
+      {
+        "name": ".rsrc",
+        "rva": 50323456,
+        "virtual_size": 27832,
+        "raw_offset": 18438656,
+        "raw_size": 28160,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.177
+      }
+    ],
+    "imports": [
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetVersionExW",
+            "hint": 0
+          },
+          {
+            "name": "GetVersion",
+            "hint": 0
+          },
+          {
+            "name": "GetVersionExA",
+            "hint": 0
+          },
+          {
+            "name": "InitializeCriticalSectionAndSpinCount",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "USER32.dll",
+        "functions": [
+          {
+            "name": "OpenClipboard",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "gdiplus.dll",
+        "functions": [
+          {
+            "name": "GdipDrawImageRect",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WINSPOOL.DRV",
+        "functions": [
+          {
+            "name": "EndPagePrinter",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "GDI32.dll",
+        "functions": [
+          {
+            "name": "SelectClipRgn",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "NETAPI32.dll",
+        "functions": [
+          {
+            "name": "Netbios",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WININET.dll",
+        "functions": [
+          {
+            "name": "InternetWriteFile",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WS2_32.dll",
+        "functions": [
+          {
+            "ordinal": 22
+          }
+        ]
+      },
+      {
+        "dll": "ODBC32.dll",
+        "functions": [
+          {
+            "ordinal": 75
+          }
+        ]
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "functions": [
+          {
+            "name": "RegSetValueExW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "SHELL32.dll",
+        "functions": [
+          {
+            "name": "FindExecutableW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "COMDLG32.dll",
+        "functions": [
+          {
+            "name": "GetSaveFileNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "VERSION.dll",
+        "functions": [
+          {
+            "name": "GetFileVersionInfoA",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "MPR.dll",
+        "functions": [
+          {
+            "name": "WNetGetUniversalNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "SHLWAPI.dll",
+        "functions": [
+          {
+            "name": "PathStripToRootW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "ole32.dll",
+        "functions": [
+          {
+            "name": "CoInitializeSecurity",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "OLEAUT32.dll",
+        "functions": [
+          {
+            "ordinal": 9
+          }
+        ]
+      },
+      {
+        "dll": "MSWSOCK.dll",
+        "functions": [
+          {
+            "name": "AcceptEx",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "CRYPT32.dll",
+        "functions": [
+          {
+            "name": "CertGetIntendedKeyUsage",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "ncrypt.dll",
+        "functions": [
+          {
+            "name": "BCryptGenRandom",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "MSIMG32.dll",
+        "functions": [
+          {
+            "name": "AlphaBlend",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "IPHLPAPI.DLL",
+        "functions": [
+          {
+            "name": "GetTcpTable",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WINTRUST.dll",
+        "functions": [
+          {
+            "name": "WinVerifyTrust",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetModuleFileNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetModuleHandleA",
+            "hint": 0
+          },
+          {
+            "name": "LoadLibraryA",
+            "hint": 0
+          },
+          {
+            "name": "LocalAlloc",
+            "hint": 0
+          },
+          {
+            "name": "LocalFree",
+            "hint": 0
+          },
+          {
+            "name": "GetModuleFileNameA",
+            "hint": 0
+          },
+          {
+            "name": "ExitProcess",
+            "hint": 0
+          }
+        ]
+      }
+    ],
+    "export_meta": {
+      "dll_name": "tally.exe",
+      "address_count": 151,
+      "name_count": 151
+    },
+    "exports": [
+      {
+        "ordinal": 1,
+        "name": "ConfirmPluginSource",
+        "rva": 4097328,
+        "forwarder": null
+      },
+      {
+        "ordinal": 2,
+        "name": "FT_Activate_Size",
+        "rva": 6825104,
+        "forwarder": null
+      },
+      {
+        "ordinal": 3,
+        "name": "FT_Add_Default_Modules",
+        "rva": 6822736,
+        "forwarder": null
+      },
+      {
+        "ordinal": 4,
+        "name": "FT_Add_Module",
+        "rva": 6825152,
+        "forwarder": null
+      },
+      {
+        "ordinal": 5,
+        "name": "FT_Angle_Diff",
+        "rva": 6826000,
+        "forwarder": null
+      },
+      {
+        "ordinal": 6,
+        "name": "FT_Atan2",
+        "rva": 6826112,
+        "forwarder": null
+      },
+      {
+        "ordinal": 7,
+        "name": "FT_Attach_File",
+        "rva": 6826224,
+        "forwarder": null
+      },
+      {
+        "ordinal": 8,
+        "name": "FT_Attach_Stream",
+        "rva": 6826544,
+        "forwarder": null
+      },
+      {
+        "ordinal": 9,
+        "name": "FT_Bitmap_Blend",
+        "rva": 7247616,
+        "forwarder": null
+      },
+      {
+        "ordinal": 10,
+        "name": "FT_Bitmap_Convert",
+        "rva": 7249248,
+        "forwarder": null
+      },
+      {
+        "ordinal": 11,
+        "name": "FT_Bitmap_Copy",
+        "rva": 7250480,
+        "forwarder": null
+      },
+      {
+        "ordinal": 12,
+        "name": "FT_Bitmap_Done",
+        "rva": 7250880,
+        "forwarder": null
+      },
+      {
+        "ordinal": 13,
+        "name": "FT_Bitmap_Embolden",
+        "rva": 7250976,
+        "forwarder": null
+      },
+      {
+        "ordinal": 14,
+        "name": "FT_Bitmap_Init",
+        "rva": 7251824,
+        "forwarder": null
+      },
+      {
+        "ordinal": 15,
+        "name": "FT_Bitmap_New",
+        "rva": 7251824,
+        "forwarder": null
+      },
+      {
+        "ordinal": 16,
+        "name": "FT_CeilFix",
+        "rva": 6827184,
+        "forwarder": null
+      },
+      {
+        "ordinal": 17,
+        "name": "FT_Cos",
+        "rva": 6827200,
+        "forwarder": null
+      },
+      {
+        "ordinal": 18,
+        "name": "FT_DivFix",
+        "rva": 6827248,
+        "forwarder": null
+      },
+      {
+        "ordinal": 19,
+        "name": "FT_Done_Face",
+        "rva": 6827360,
+        "forwarder": null
+      },
+      {
+        "ordinal": 20,
+        "name": "FT_Done_FreeType",
+        "rva": 6822816,
+        "forwarder": null
+      },
+      {
+        "ordinal": 21,
+        "name": "FT_Done_Library",
+        "rva": 6827728,
+        "forwarder": null
+      },
+      {
+        "ordinal": 22,
+        "name": "FT_Done_MM_Var",
+        "rva": 7240496,
+        "forwarder": null
+      },
+      {
+        "ordinal": 23,
+        "name": "FT_Done_Size",
+        "rva": 6828144,
+        "forwarder": null
+      },
+      {
+        "ordinal": 24,
+        "name": "FT_Error_String",
+        "rva": 6263728,
+        "forwarder": null
+      },
+      {
+        "ordinal": 25,
+        "name": "FT_Face_GetCharVariantIndex",
+        "rva": 6828432,
+        "forwarder": null
+      },
+      {
+        "ordinal": 26,
+        "name": "FT_Face_GetCharVariantIsDefault",
+        "rva": 6828560,
+        "forwarder": null
+      },
+      {
+        "ordinal": 27,
+        "name": "FT_Face_GetCharsOfVariant",
+        "rva": 6828640,
+        "forwarder": null
+      },
+      {
+        "ordinal": 28,
+        "name": "FT_Face_GetVariantSelectors",
+        "rva": 6828720,
+        "forwarder": null
+      },
+      {
+        "ordinal": 29,
+        "name": "FT_Face_GetVariantsOfChar",
+        "rva": 6828784,
+        "forwarder": null
+      },
+      {
+        "ordinal": 30,
+        "name": "FT_Face_Properties",
+        "rva": 6828864,
+        "forwarder": null
+      },
+      {
+        "ordinal": 31,
+        "name": "FT_FloorFix",
+        "rva": 6829040,
+        "forwarder": null
+      },
+      {
+        "ordinal": 32,
+        "name": "FT_Get_Advance",
+        "rva": 6829056,
+        "forwarder": null
+      },
+      {
+        "ordinal": 33,
+        "name": "FT_Get_Advances",
+        "rva": 6829264,
+        "forwarder": null
+      },
+      {
+        "ordinal": 34,
+        "name": "FT_Get_CMap_Format",
+        "rva": 6829648,
+        "forwarder": null
+      },
+      {
+        "ordinal": 35,
+        "name": "FT_Get_CMap_Language_ID",
+        "rva": 6829744,
+        "forwarder": null
+      },
+      {
+        "ordinal": 36,
+        "name": "FT_Get_Char_Index",
+        "rva": 6829840,
+        "forwarder": null
+      },
+      {
+        "ordinal": 37,
+        "name": "FT_Get_Charmap_Index",
+        "rva": 6829920,
+        "forwarder": null
+      },
+      {
+        "ordinal": 38,
+        "name": "FT_Get_Color_Glyph_ClipBox",
+        "rva": 6829984,
+        "forwarder": null
+      },
+      {
+        "ordinal": 39,
+        "name": "FT_Get_Color_Glyph_Layer",
+        "rva": 6830032,
+        "forwarder": null
+      },
+      {
+        "ordinal": 40,
+        "name": "FT_Get_Color_Glyph_Paint",
+        "rva": 6830096,
+        "forwarder": null
+      },
+      {
+        "ordinal": 41,
+        "name": "FT_Get_Colorline_Stops",
+        "rva": 6830144,
+        "forwarder": null
+      },
+      {
+        "ordinal": 42,
+        "name": "FT_Get_Default_Named_Instance",
+        "rva": 7240528,
+        "forwarder": null
+      },
+      {
+        "ordinal": 43,
+        "name": "FT_Get_First_Char",
+        "rva": 6830192,
+        "forwarder": null
+      },
+      {
+        "ordinal": 44,
+        "name": "FT_Get_Font_Format",
+        "rva": 6830352,
+        "forwarder": null
+      },
+      {
+        "ordinal": 45,
+        "name": "FT_Get_Glyph_Name",
+        "rva": 6830416,
+        "forwarder": null
+      },
+      {
+        "ordinal": 46,
+        "name": "FT_Get_Kerning",
+        "rva": 6830640,
+        "forwarder": null
+      },
+      {
+        "ordinal": 47,
+        "name": "FT_Get_MM_Blend_Coordinates",
+        "rva": 7240752,
+        "forwarder": null
+      },
+      {
+        "ordinal": 48,
+        "name": "FT_Get_MM_Var",
+        "rva": 7240992,
+        "forwarder": null
+      },
+      {
+        "ordinal": 49,
+        "name": "FT_Get_MM_WeightVector",
+        "rva": 7241216,
+        "forwarder": null
+      },
+      {
+        "ordinal": 50,
+        "name": "FT_Get_Module",
+        "rva": 6831088,
+        "forwarder": null
+      },
+      {
+        "ordinal": 51,
+        "name": "FT_Get_Multi_Master",
+        "rva": 7241472,
+        "forwarder": null
+      },
+      {
+        "ordinal": 52,
+        "name": "FT_Get_Name_Index",
+        "rva": 6831376,
+        "forwarder": null
+      },
+      {
+        "ordinal": 53,
+        "name": "FT_Get_Next_Char",
+        "rva": 6831536,
+        "forwarder": null
+      },
+      {
+        "ordinal": 54,
+        "name": "FT_Get_Paint",
+        "rva": 6831664,
+        "forwarder": null
+      },
+      {
+        "ordinal": 55,
+        "name": "FT_Get_Paint_Layers",
+        "rva": 6831744,
+        "forwarder": null
+      },
+      {
+        "ordinal": 56,
+        "name": "FT_Get_Postscript_Name",
+        "rva": 6831792,
+        "forwarder": null
+      },
+      {
+        "ordinal": 57,
+        "name": "FT_Get_Renderer",
+        "rva": 6831920,
+        "forwarder": null
+      },
+      {
+        "ordinal": 58,
+        "name": "FT_Get_Sfnt_LangTag",
+        "rva": 6831968,
+        "forwarder": null
+      },
+      {
+        "ordinal": 59,
+        "name": "FT_Get_Sfnt_Name",
+        "rva": 6832288,
+        "forwarder": null
+      },
+      {
+        "ordinal": 60,
+        "name": "FT_Get_Sfnt_Name_Count",
+        "rva": 6832624,
+        "forwarder": null
+      },
+      {
+        "ordinal": 61,
+        "name": "FT_Get_Sfnt_Table",
+        "rva": 6832656,
+        "forwarder": null
+      },
+      {
+        "ordinal": 62,
+        "name": "FT_Get_SubGlyph_Info",
+        "rva": 6832752,
+        "forwarder": null
+      },
+      {
+        "ordinal": 63,
+        "name": "FT_Get_Track_Kerning",
+        "rva": 6832848,
+        "forwarder": null
+      },
+      {
+        "ordinal": 64,
+        "name": "FT_Get_Transform",
+        "rva": 6832976,
+        "forwarder": null
+      },
+      {
+        "ordinal": 65,
+        "name": "FT_Get_TrueType_Engine_Type",
+        "rva": 6833024,
+        "forwarder": null
+      },
+      {
+        "ordinal": 66,
+        "name": "FT_Get_Var_Axis_Flags",
+        "rva": 7241696,
+        "forwarder": null
+      },
+      {
+        "ordinal": 67,
+        "name": "FT_Get_Var_Blend_Coordinates",
+        "rva": 7240752,
+        "forwarder": null
+      },
+      {
+        "ordinal": 68,
+        "name": "FT_Get_Var_Design_Coordinates",
+        "rva": 7241744,
+        "forwarder": null
+      },
+      {
+        "ordinal": 69,
+        "name": "FT_Get_X11_Font_Format",
+        "rva": 6830352,
+        "forwarder": null
+      },
+      {
+        "ordinal": 70,
+        "name": "FT_GlyphSlot_Own_Bitmap",
+        "rva": 7251872,
+        "forwarder": null
+      },
+      {
+        "ordinal": 71,
+        "name": "FT_Init_FreeType",
+        "rva": 6822880,
+        "forwarder": null
+      },
+      {
+        "ordinal": 72,
+        "name": "FT_Library_SetLcdFilter",
+        "rva": 6408080,
+        "forwarder": null
+      },
+      {
+        "ordinal": 73,
+        "name": "FT_Library_SetLcdFilterWeights",
+        "rva": 6408080,
+        "forwarder": null
+      },
+      {
+        "ordinal": 74,
+        "name": "FT_Library_SetLcdGeometry",
+        "rva": 6835792,
+        "forwarder": null
+      },
+      {
+        "ordinal": 75,
+        "name": "FT_Library_Version",
+        "rva": 6835840,
+        "forwarder": null
+      },
+      {
+        "ordinal": 76,
+        "name": "FT_List_Add",
+        "rva": 6835888,
+        "forwarder": null
+      },
+      {
+        "ordinal": 77,
+        "name": "FT_List_Finalize",
+        "rva": 6835936,
+        "forwarder": null
+      },
+      {
+        "ordinal": 78,
+        "name": "FT_List_Find",
+        "rva": 6836064,
+        "forwarder": null
+      },
+      {
+        "ordinal": 79,
+        "name": "FT_List_Insert",
+        "rva": 6836112,
+        "forwarder": null
+      },
+      {
+        "ordinal": 80,
+        "name": "FT_List_Iterate",
+        "rva": 6836160,
+        "forwarder": null
+      },
+      {
+        "ordinal": 81,
+        "name": "FT_List_Remove",
+        "rva": 6836272,
+        "forwarder": null
+      },
+      {
+        "ordinal": 82,
+        "name": "FT_List_Up",
+        "rva": 6836320,
+        "forwarder": null
+      },
+      {
+        "ordinal": 83,
+        "name": "FT_Load_Char",
+        "rva": 6836384,
+        "forwarder": null
+      },
+      {
+        "ordinal": 84,
+        "name": "FT_Load_Glyph",
+        "rva": 6836480,
+        "forwarder": null
+      },
+      {
+        "ordinal": 85,
+        "name": "FT_Load_Sfnt_Table",
+        "rva": 6838240,
+        "forwarder": null
+      },
+      {
+        "ordinal": 86,
+        "name": "FT_Matrix_Invert",
+        "rva": 6838880,
+        "forwarder": null
+      },
+      {
+        "ordinal": 87,
+        "name": "FT_Matrix_Multiply",
+        "rva": 6839072,
+        "forwarder": null
+      },
+      {
+        "ordinal": 88,
+        "name": "FT_MulDiv",
+        "rva": 6839920,
+        "forwarder": null
+      },
+      {
+        "ordinal": 89,
+        "name": "FT_MulFix",
+        "rva": 6840192,
+        "forwarder": null
+      },
+      {
+        "ordinal": 90,
+        "name": "FT_New_Face",
+        "rva": 6840224,
+        "forwarder": null
+      },
+      {
+        "ordinal": 91,
+        "name": "FT_New_Library",
+        "rva": 6840816,
+        "forwarder": null
+      },
+      {
+        "ordinal": 92,
+        "name": "FT_New_Memory_Face",
+        "rva": 6840976,
+        "forwarder": null
+      },
+      {
+        "ordinal": 93,
+        "name": "FT_New_Size",
+        "rva": 6841056,
+        "forwarder": null
+      },
+      {
+        "ordinal": 94,
+        "name": "FT_Open_Face",
+        "rva": 6841520,
+        "forwarder": null
+      },
+      {
+        "ordinal": 95,
+        "name": "FT_Outline_Check",
+        "rva": 6841552,
+        "forwarder": null
+      },
+      {
+        "ordinal": 96,
+        "name": "FT_Outline_Copy",
+        "rva": 6841664,
+        "forwarder": null
+      },
+      {
+        "ordinal": 97,
+        "name": "FT_Outline_Decompose",
+        "rva": 6841856,
+        "forwarder": null
+      },
+      {
+        "ordinal": 98,
+        "name": "FT_Outline_Done",
+        "rva": 6842816,
+        "forwarder": null
+      },
+      {
+        "ordinal": 99,
+        "name": "FT_Outline_Embolden",
+        "rva": 6843008,
+        "forwarder": null
+      },
+      {
+        "ordinal": 100,
+        "name": "FT_Outline_EmboldenXY",
+        "rva": 6843024,
+        "forwarder": null
+      },
+      {
+        "ordinal": 101,
+        "name": "FT_Outline_Get_Bitmap",
+        "rva": 6844288,
+        "forwarder": null
+      },
+      {
+        "ordinal": 102,
+        "name": "FT_Outline_Get_CBox",
+        "rva": 6844416,
+        "forwarder": null
+      },
+      {
+        "ordinal": 103,
+        "name": "FT_Outline_Get_Orientation",
+        "rva": 6844592,
+        "forwarder": null
+      },
+      {
+        "ordinal": 104,
+        "name": "FT_Outline_New",
+        "rva": 6845040,
+        "forwarder": null
+      },
+      {
+        "ordinal": 105,
+        "name": "FT_Outline_Render",
+        "rva": 6845584,
+        "forwarder": null
+      },
+      {
+        "ordinal": 106,
+        "name": "FT_Outline_Reverse",
+        "rva": 6846032,
+        "forwarder": null
+      },
+      {
+        "ordinal": 107,
+        "name": "FT_Outline_Transform",
+        "rva": 6846240,
+        "forwarder": null
+      },
+      {
+        "ordinal": 108,
+        "name": "FT_Outline_Translate",
+        "rva": 6846480,
+        "forwarder": null
+      },
+      {
+        "ordinal": 109,
+        "name": "FT_Palette_Data_Get",
+        "rva": 6846544,
+        "forwarder": null
+      },
+      {
+        "ordinal": 110,
+        "name": "FT_Palette_Select",
+        "rva": 6846656,
+        "forwarder": null
+      },
+      {
+        "ordinal": 111,
+        "name": "FT_Palette_Set_Foreground_Color",
+        "rva": 6846800,
+        "forwarder": null
+      },
+      {
+        "ordinal": 112,
+        "name": "FT_Property_Get",
+        "rva": 6846848,
+        "forwarder": null
+      },
+      {
+        "ordinal": 113,
+        "name": "FT_Property_Set",
+        "rva": 6847120,
+        "forwarder": null
+      },
+      {
+        "ordinal": 114,
+        "name": "FT_Reference_Face",
+        "rva": 6849904,
+        "forwarder": null
+      },
+      {
+        "ordinal": 115,
+        "name": "FT_Reference_Library",
+        "rva": 6849936,
+        "forwarder": null
+      },
+      {
+        "ordinal": 116,
+        "name": "FT_Remove_Module",
+        "rva": 6849968,
+        "forwarder": null
+      },
+      {
+        "ordinal": 117,
+        "name": "FT_Render_Glyph",
+        "rva": 6850128,
+        "forwarder": null
+      },
+      {
+        "ordinal": 118,
+        "name": "FT_Request_Size",
+        "rva": 6851632,
+        "forwarder": null
+      },
+      {
+        "ordinal": 119,
+        "name": "FT_RoundFix",
+        "rva": 6852080,
+        "forwarder": null
+      },
+      {
+        "ordinal": 120,
+        "name": "FT_Select_Charmap",
+        "rva": 6852112,
+        "forwarder": null
+      },
+      {
+        "ordinal": 121,
+        "name": "FT_Select_Size",
+        "rva": 6852416,
+        "forwarder": null
+      },
+      {
+        "ordinal": 122,
+        "name": "FT_Set_Char_Size",
+        "rva": 6852736,
+        "forwarder": null
+      },
+      {
+        "ordinal": 123,
+        "name": "FT_Set_Charmap",
+        "rva": 6852880,
+        "forwarder": null
+      },
+      {
+        "ordinal": 124,
+        "name": "FT_Set_Debug_Hook",
+        "rva": 6853104,
+        "forwarder": null
+      },
+      {
+        "ordinal": 125,
+        "name": "FT_Set_Default_Log_Handler",
+        "rva": 6200016,
+        "forwarder": null
+      },
+      {
+        "ordinal": 126,
+        "name": "FT_Set_Default_Properties",
+        "rva": 6823040,
+        "forwarder": null
+      },
+      {
+        "ordinal": 127,
+        "name": "FT_Set_Log_Handler",
+        "rva": 6200016,
+        "forwarder": null
+      },
+      {
+        "ordinal": 128,
+        "name": "FT_Set_MM_Blend_Coordinates",
+        "rva": 7241984,
+        "forwarder": null
+      },
+      {
+        "ordinal": 129,
+        "name": "FT_Set_MM_Design_Coordinates",
+        "rva": 7242480,
+        "forwarder": null
+      },
+      {
+        "ordinal": 130,
+        "name": "FT_Set_MM_WeightVector",
+        "rva": 7242784,
+        "forwarder": null
+      },
+      {
+        "ordinal": 131,
+        "name": "FT_Set_Named_Instance",
+        "rva": 7243088,
+        "forwarder": null
+      },
+      {
+        "ordinal": 132,
+        "name": "FT_Set_Pixel_Sizes",
+        "rva": 6853136,
+        "forwarder": null
+      },
+      {
+        "ordinal": 133,
+        "name": "FT_Set_Renderer",
+        "rva": 6853696,
+        "forwarder": null
+      },
+      {
+        "ordinal": 134,
+        "name": "FT_Set_Transform",
+        "rva": 6853984,
+        "forwarder": null
+      },
+      {
+        "ordinal": 135,
+        "name": "FT_Set_Var_Blend_Coordinates",
+        "rva": 7241984,
+        "forwarder": null
+      },
+      {
+        "ordinal": 136,
+        "name": "FT_Set_Var_Design_Coordinates",
+        "rva": 7243536,
+        "forwarder": null
+      },
+      {
+        "ordinal": 137,
+        "name": "FT_Sfnt_Table_Info",
+        "rva": 6854128,
+        "forwarder": null
+      },
+      {
+        "ordinal": 138,
+        "name": "FT_Sin",
+        "rva": 6854272,
+        "forwarder": null
+      },
+      {
+        "ordinal": 139,
+        "name": "FT_Stream_OpenLZW",
+        "rva": 7244032,
+        "forwarder": null
+      },
+      {
+        "ordinal": 140,
+        "name": "FT_Tan",
+        "rva": 6857840,
+        "forwarder": null
+      },
+      {
+        "ordinal": 141,
+        "name": "FT_Trace_Set_Default_Level",
+        "rva": 6200016,
+        "forwarder": null
+      },
+      {
+        "ordinal": 142,
+        "name": "FT_Trace_Set_Level",
+        "rva": 6200016,
+        "forwarder": null
+      },
+      {
+        "ordinal": 143,
+        "name": "FT_Vector_From_Polar",
+        "rva": 6857984,
+        "forwarder": null
+      },
+      {
+        "ordinal": 144,
+        "name": "FT_Vector_Length",
+        "rva": 6858016,
+        "forwarder": null
+      },
+      {
+        "ordinal": 145,
+        "name": "FT_Vector_Polarize",
+        "rva": 6858736,
+        "forwarder": null
+      },
+      {
+        "ordinal": 146,
+        "name": "FT_Vector_Rotate",
+        "rva": 6858976,
+        "forwarder": null
+      },
+      {
+        "ordinal": 147,
+        "name": "FT_Vector_Transform",
+        "rva": 6859312,
+        "forwarder": null
+      },
+      {
+        "ordinal": 148,
+        "name": "FT_Vector_Unit",
+        "rva": 6859648,
+        "forwarder": null
+      },
+      {
+        "ordinal": 149,
+        "name": "TT_New_Context",
+        "rva": 6903264,
+        "forwarder": null
+      },
+      {
+        "ordinal": 150,
+        "name": "TT_RunIns",
+        "rva": 6905312,
+        "forwarder": null
+      }
+    ],
+    "resources": [
+      {
+        "path": [
+          3,
+          1,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 50324048,
+        "size": 3762,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          2,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 50327812,
+        "size": 9640,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          3,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 50337452,
+        "size": 4264,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          4,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 50341716,
+        "size": 2440,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          5,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 50344156,
+        "size": 1128,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          6,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 50345284,
+        "size": 4264,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          14,
+          100,
+          1033
+        ],
+        "type": "GROUP_ICON",
+        "rva": 50349548,
+        "size": 76,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          14,
+          101,
+          1033
+        ],
+        "type": "GROUP_ICON",
+        "rva": 50349624,
+        "size": 20,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          16,
+          1,
+          1033
+        ],
+        "type": "VERSION",
+        "rva": 50349644,
+        "size": 712,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          24,
+          1,
+          1033
+        ],
+        "type": "MANIFEST",
+        "rva": 50350356,
+        "size": 932,
+        "codepage": 1252,
+        "readable": true
+      }
+    ],
+    "version": [
+      {
+        "resource_path": [
+          16,
+          1,
+          1033
+        ],
+        "file": "1.1.7.2",
+        "product": "1.1.7.2"
+      }
+    ],
+    "pdb_markers": [
+      {
+        "offset": 4788424,
+        "basename": "tally.pdb"
+      }
+    ]
+  },
+  {
+    "file": "naimeshSetup.exe",
+    "sha256": "563d3a6cab0ec6e757ca83b3016df8dcc2664231e888471f003894e9d0579973",
+    "bytes": 3364616,
+    "dos_magic": "MZ",
+    "e_lfanew": 288,
+    "pe_signature": "50450000",
+    "machine": "0x14c",
+    "pe64": false,
+    "subsystem": 2,
+    "entry_rva": 5095020,
+    "image_base": "0x400000",
+    "linker": "14.35",
+    "timestamp": 1790852733,
+    "coff_symbols": {
+      "pointer": 0,
+      "count": 0
+    },
+    "optional": {
+      "magic": "0x10b",
+      "size": 224,
+      "section_alignment": 4096,
+      "file_alignment": 512,
+      "size_of_image": 7671808,
+      "size_of_headers": 1024,
+      "dll_characteristics": "0x8140",
+      "number_of_rva_and_sizes": 16
+    },
+    "directories": [
+      {
+        "rva": 5041820,
+        "size": 3152
+      },
+      {
+        "rva": 5012896,
+        "size": 360
+      },
+      {
+        "rva": 7643136,
+        "size": 26692
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 3354112,
+        "size": 10504
+      },
+      {
+        "rva": 7614464,
+        "size": 28204
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 5234116,
+        "size": 32
+      },
+      {
+        "rva": 7612732,
+        "size": 64
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 5226496,
+        "size": 160
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      }
+    ],
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 1930252,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x60000020",
+        "permissions": "XR-",
+        "entropy": null
+      },
+      {
+        "name": ".rdata",
+        "rva": 1937408,
+        "virtual_size": 671934,
+        "raw_offset": 1024,
+        "raw_size": 672256,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.721
+      },
+      {
+        "name": ".data",
+        "rva": 2613248,
+        "virtual_size": 857320,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0xc0000040",
+        "permissions": "-RW",
+        "entropy": null
+      },
+      {
+        "name": ".vmp0",
+        "rva": 3473408,
+        "virtual_size": 1512294,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0xe0000060",
+        "permissions": "XRW",
+        "entropy": null
+      },
+      {
+        "name": ".vmp1",
+        "rva": 4988928,
+        "virtual_size": 2624804,
+        "raw_offset": 673280,
+        "raw_size": 2625024,
+        "characteristics": "0xe0000060",
+        "permissions": "XRW",
+        "entropy": 7.938
+      },
+      {
+        "name": ".reloc",
+        "rva": 7614464,
+        "virtual_size": 28204,
+        "raw_offset": 3298304,
+        "raw_size": 28672,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.918
+      },
+      {
+        "name": ".rsrc",
+        "rva": 7643136,
+        "virtual_size": 26692,
+        "raw_offset": 3326976,
+        "raw_size": 27136,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.771
+      }
+    ],
+    "imports": [
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetVersionExW",
+            "hint": 0
+          },
+          {
+            "name": "GetStringTypeW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "USER32.dll",
+        "functions": [
+          {
+            "name": "GetSystemMetrics",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "GDI32.dll",
+        "functions": [
+          {
+            "name": "GetDeviceCaps",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WS2_32.dll",
+        "functions": [
+          {
+            "ordinal": 18
+          }
+        ]
+      },
+      {
+        "dll": "COMCTL32.dll",
+        "functions": [
+          {
+            "ordinal": 17
+          }
+        ]
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "functions": [
+          {
+            "name": "CryptDestroyHash",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "SHELL32.dll",
+        "functions": [
+          {
+            "name": "SHBrowseForFolderW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "SHLWAPI.dll",
+        "functions": [
+          {
+            "name": "PathRemoveBackslashW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "ole32.dll",
+        "functions": [
+          {
+            "name": "CoCreateInstance",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "IPHLPAPI.DLL",
+        "functions": [
+          {
+            "name": "GetTcpTable",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "NETAPI32.dll",
+        "functions": [
+          {
+            "name": "NetShareEnum",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WININET.dll",
+        "functions": [
+          {
+            "name": "InternetCloseHandle",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "MPR.dll",
+        "functions": [
+          {
+            "name": "WNetGetUniversalNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "OLEAUT32.dll",
+        "functions": [
+          {
+            "ordinal": 12
+          }
+        ]
+      },
+      {
+        "dll": "CRYPT32.dll",
+        "functions": [
+          {
+            "name": "CertFindCertificateInStore",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetModuleFileNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetModuleHandleA",
+            "hint": 0
+          },
+          {
+            "name": "LoadLibraryA",
+            "hint": 0
+          },
+          {
+            "name": "LocalAlloc",
+            "hint": 0
+          },
+          {
+            "name": "LocalFree",
+            "hint": 0
+          },
+          {
+            "name": "GetModuleFileNameA",
+            "hint": 0
+          },
+          {
+            "name": "ExitProcess",
+            "hint": 0
+          }
+        ]
+      }
+    ],
+    "export_meta": {
+      "dll_name": null,
+      "address_count": 1,
+      "name_count": 1
+    },
+    "exports": [],
+    "resources": [
+      {
+        "path": [
+          3,
+          1,
+          16393
+        ],
+        "type": "ICON",
+        "rva": 7643632,
+        "size": 6815,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          2,
+          16393
+        ],
+        "type": "ICON",
+        "rva": 7650448,
+        "size": 9640,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          3,
+          16393
+        ],
+        "type": "ICON",
+        "rva": 7660088,
+        "size": 4264,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          4,
+          16393
+        ],
+        "type": "ICON",
+        "rva": 7664352,
+        "size": 2440,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          5,
+          16393
+        ],
+        "type": "ICON",
+        "rva": 7666792,
+        "size": 1128,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          14,
+          101,
+          16393
+        ],
+        "type": "GROUP_ICON",
+        "rva": 7667920,
+        "size": 76,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          16,
+          1,
+          16393
+        ],
+        "type": "VERSION",
+        "rva": 7667996,
+        "size": 672,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          24,
+          1,
+          1033
+        ],
+        "type": "MANIFEST",
+        "rva": 7668668,
+        "size": 1160,
+        "codepage": 1252,
+        "readable": true
+      }
+    ],
+    "version": [
+      {
+        "resource_path": [
+          16,
+          1,
+          16393
+        ],
+        "file": "1.1.7.2",
+        "product": "1.1.7.2"
+      }
+    ],
+    "pdb_markers": [
+      {
+        "offset": 650420,
+        "basename": "setup.pdb"
+      }
+    ]
+  },
+  {
+    "file": "naimeshtallygatewayserver.exe",
+    "sha256": "3f9fb59f0516b8e65a7c1a3ec8309a3ce9a12ef575d88b4c07c39872aa11f8fb",
+    "bytes": 4259008,
+    "dos_magic": "MZ",
+    "e_lfanew": 312,
+    "pe_signature": "50450000",
+    "machine": "0x8664",
+    "pe64": true,
+    "subsystem": 3,
+    "entry_rva": 6139815,
+    "image_base": "0x140000000",
+    "linker": "14.35",
+    "timestamp": 1790851753,
+    "coff_symbols": {
+      "pointer": 0,
+      "count": 0
+    },
+    "optional": {
+      "magic": "0x20b",
+      "size": 240,
+      "section_alignment": 4096,
+      "file_alignment": 512,
+      "size_of_image": 9183232,
+      "size_of_headers": 1024,
+      "dll_characteristics": "0x8160",
+      "number_of_rva_and_sizes": 16
+    },
+    "directories": [
+      {
+        "rva": 5920184,
+        "size": 3152
+      },
+      {
+        "rva": 5945840,
+        "size": 340
+      },
+      {
+        "rva": 9154560,
+        "size": 26735
+      },
+      {
+        "rva": 4067328,
+        "size": 128172
+      },
+      {
+        "rva": 4248576,
+        "size": 10432
+      },
+      {
+        "rva": 9125888,
+        "size": 27808
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 5925672,
+        "size": 56
+      },
+      {
+        "rva": 9124456,
+        "size": 320
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 7696384,
+        "size": 320
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      }
+    ],
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 2802595,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x60000020",
+        "permissions": "XR-",
+        "entropy": null
+      },
+      {
+        "name": ".rdata",
+        "rva": 2809856,
+        "virtual_size": 973638,
+        "raw_offset": 1024,
+        "raw_size": 973824,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.433
+      },
+      {
+        "name": ".data",
+        "rva": 3784704,
+        "virtual_size": 281100,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0xc0000040",
+        "permissions": "-RW",
+        "entropy": null
+      },
+      {
+        "name": ".pdata",
+        "rva": 4067328,
+        "virtual_size": 128172,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": null
+      },
+      {
+        "name": "_RDATA",
+        "rva": 4198400,
+        "virtual_size": 348,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": null
+      },
+      {
+        "name": ".vmp0",
+        "rva": 4202496,
+        "virtual_size": 1703419,
+        "raw_offset": 0,
+        "raw_size": 0,
+        "characteristics": "0xe0000060",
+        "permissions": "XRW",
+        "entropy": null
+      },
+      {
+        "name": ".vmp1",
+        "rva": 5906432,
+        "virtual_size": 3218344,
+        "raw_offset": 974848,
+        "raw_size": 3218432,
+        "characteristics": "0xe0000060",
+        "permissions": "XRW",
+        "entropy": 7.942
+      },
+      {
+        "name": ".reloc",
+        "rva": 9125888,
+        "virtual_size": 27808,
+        "raw_offset": 4193280,
+        "raw_size": 28160,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.456
+      },
+      {
+        "name": ".rsrc",
+        "rva": 9154560,
+        "virtual_size": 26735,
+        "raw_offset": 4221440,
+        "raw_size": 27136,
+        "characteristics": "0x40000040",
+        "permissions": "-R-",
+        "entropy": 5.756
+      }
+    ],
+    "imports": [
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetVersionExW",
+            "hint": 0
+          },
+          {
+            "name": "GetVersionExA",
+            "hint": 0
+          },
+          {
+            "name": "GetVersion",
+            "hint": 0
+          },
+          {
+            "name": "GetOEMCP",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "USER32.dll",
+        "functions": [
+          {
+            "name": "GetWindowThreadProcessId",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WS2_32.dll",
+        "functions": [
+          {
+            "name": "FreeAddrInfoW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "functions": [
+          {
+            "name": "InitializeSecurityDescriptor",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "ole32.dll",
+        "functions": [
+          {
+            "name": "CoTaskMemFree",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "NETAPI32.dll",
+        "functions": [
+          {
+            "name": "NetApiBufferFree",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "WININET.dll",
+        "functions": [
+          {
+            "name": "InternetGetConnectedState",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "SHELL32.dll",
+        "functions": [
+          {
+            "name": "SHGetKnownFolderPath",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "VERSION.dll",
+        "functions": [
+          {
+            "name": "VerQueryValueA",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "MPR.dll",
+        "functions": [
+          {
+            "name": "WNetGetUniversalNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "SHLWAPI.dll",
+        "functions": [
+          {
+            "name": "UrlUnescapeW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "OLEAUT32.dll",
+        "functions": [
+          {
+            "ordinal": 6
+          }
+        ]
+      },
+      {
+        "dll": "CRYPT32.dll",
+        "functions": [
+          {
+            "name": "CertFindCertificateInStore",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "IPHLPAPI.DLL",
+        "functions": [
+          {
+            "name": "GetTcpTable",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetModuleFileNameW",
+            "hint": 0
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "name": "GetModuleHandleA",
+            "hint": 0
+          },
+          {
+            "name": "LoadLibraryA",
+            "hint": 0
+          },
+          {
+            "name": "LocalAlloc",
+            "hint": 0
+          },
+          {
+            "name": "LocalFree",
+            "hint": 0
+          },
+          {
+            "name": "GetModuleFileNameA",
+            "hint": 0
+          },
+          {
+            "name": "ExitProcess",
+            "hint": 0
+          }
+        ]
+      }
+    ],
+    "export_meta": {
+      "dll_name": null,
+      "address_count": 1,
+      "name_count": 1
+    },
+    "exports": [],
+    "resources": [
+      {
+        "path": [
+          3,
+          1,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 9155056,
+        "size": 7270,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          2,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 9162328,
+        "size": 9640,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          3,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 9171968,
+        "size": 4264,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          4,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 9176232,
+        "size": 2440,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          3,
+          5,
+          1033
+        ],
+        "type": "ICON",
+        "rva": 9178672,
+        "size": 1128,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          14,
+          1,
+          1033
+        ],
+        "type": "GROUP_ICON",
+        "rva": 9179800,
+        "size": 76,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          16,
+          1,
+          1033
+        ],
+        "type": "VERSION",
+        "rva": 9179876,
+        "size": 716,
+        "codepage": 1252,
+        "readable": true
+      },
+      {
+        "path": [
+          24,
+          1,
+          1033
+        ],
+        "type": "MANIFEST",
+        "rva": 9180592,
+        "size": 703,
+        "codepage": 1252,
+        "readable": true
+      }
+    ],
+    "version": [
+      {
+        "resource_path": [
+          16,
+          1,
+          1033
+        ],
+        "file": "1.1.7.2",
+        "product": "1.1.7.2"
+      }
+    ],
+    "pdb_markers": [
+      {
+        "offset": 813452,
+        "basename": "tallygatewayserver.pdb"
+      }
+    ]
+  }
+]
