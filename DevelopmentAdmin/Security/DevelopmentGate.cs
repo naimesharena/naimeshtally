@@ -7,7 +7,7 @@ public interface IWindowsContext
     string Sid { get; }
     string Name { get; }
     bool IsElevatedAdministrator { get; }
-    bool IsMemberOf(string windowsGroup) { get; }
+    bool IsMemberOf(string windowsGroup);
 }
 public sealed class WindowsContext : IWindowsContext
 {

@@ -2,7 +2,17 @@
  <Grid Margin="20"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
   <TextBlock Text="Development administration (not a production entitlement)" FontSize="22" FontWeight="SemiBold"/>
   <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,12"><Button Content="Sign in with Windows" Click="SignIn" Margin="0,0,8,0"/><Button Content="Sign out" Click="SignOut" Margin="0,0,8,0"/><Button Content="Refresh" Click="Refresh"/><TextBlock x:Name="Status" Margin="14,4,0,0" Text="Not authenticated"/></StackPanel>
-  <TabControl Grid.Row="2"><TabItem Header="Overview"><StackPanel Margin="12"><TextBlock x:Name="OverviewText" TextWrapping="Wrap"/></StackPanel></TabItem>
+  <TabControl Grid.Row="2">
+   <TabItem Header="Original installation"><ScrollViewer><StackPanel Margin="12">
+    <TextBlock Text="Select an authorized original installation folder. Read-only inspection; no binaries are launched." TextWrapping="Wrap"/>
+    <TextBox x:Name="OriginalFolder" ToolTip="Folder containing the original uploaded executable and INI files" Margin="0,8"/>
+    <Button Content="Inspect original installation" Click="InspectOriginal" HorizontalAlignment="Left"/>
+    <TextBlock x:Name="OriginalStatus" TextWrapping="Wrap" Margin="0,12"/>
+    <TextBlock Text="Optional local-only TCP check (explicit approval; configured gateway port only). Reachability is not identity or license validation." TextWrapping="Wrap"/>
+    <CheckBox x:Name="ApproveLoopback" Content="I approve one 127.0.0.1 TCP check for this installation" Margin="0,8"/>
+    <Button Content="Check approved local gateway port" Click="CheckGatewayPort" HorizontalAlignment="Left"/>
+    <TextBlock x:Name="PortStatus" TextWrapping="Wrap" Margin="0,8"/>
+   </StackPanel></ScrollViewer></TabItem><TabItem Header="Overview"><StackPanel Margin="12"><TextBlock x:Name="OverviewText" TextWrapping="Wrap"/></StackPanel></TabItem>
    <TabItem Header="Settings"><StackPanel Margin="12"><TextBlock Text="Development-only diagnostic note (never enter secrets)"/><TextBox x:Name="Note" MaxLength="2048"/><Button Content="Save note" Click="SaveNote" HorizontalAlignment="Left" Margin="0,8"/></StackPanel></TabItem>
    <TabItem Header="Database &amp; backup test"><StackPanel Margin="12"><TextBlock Text="Backup test stays in isolated development storage. Never restores over a live database." TextWrapping="Wrap"/><Button Content="Run isolated backup/restore verification" Click="TestBackup" HorizontalAlignment="Left" Margin="0,8"/></StackPanel></TabItem>
    <TabItem Header="Activity"><StackPanel Margin="12"><Button Content="Refresh activity" Click="RefreshActivity" HorizontalAlignment="Left"/><ListBox x:Name="ActivityList" Height="330"/></StackPanel></TabItem>
