@@ -1,0 +1,40 @@
+using System.Windows;
+using NaimeshTally.DevelopmentAdmin.Data;
+using NaimeshTally.DevelopmentAdmin.Security;
+using NaimeshTally.DevelopmentAdmin.Services;
+namespace NaimeshTally.DevelopmentAdmin.App;
+public partial class MainWindow : Window
+{
+    private readonly DevelopmentAdminService admin;
+    private readonly DevelopmentAuthorization auth;
+    private readonly string dataDirectory;
+    public MainWindow()
+    {
+        InitializeComponent();
+        var windows = new WindowsContext();
+        var programFiles = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
+        dataDirectory = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "NaimeshTally", "DevelopmentAdmin");
+        var environment = new DevelopmentEnvironment(windows, AppContext.BaseDirectory, programFiles, dataDirectory);
+        auth = new DevelopmentAuthorization(environment, windows, new SystemClock());
+        admin = new DevelopmentAdminService(auth, new DevelopmentStore(environment, auth));
+        Closed += (_, _) => auth.SignOut();
+    }
+    private void Run(Action action)
+    {
+        try { action(); Status.Text = "Operation completed — development installation only"; }
+        catch (UnauthorizedAccessException) { Status.Text = "Access denied or session expired. Sign in again."; OverviewText.Text = ""; UsersText.Text = ""; ActivityList.ItemsSource = null; }
+        catch (Exception) { Status.Text = "Operation failed. Consult Windows Event Log or administrator; no secrets displayed."; }
+    }
+    private void SignIn(object sender, RoutedEventArgs e) => Run(() => { admin.SignIn(); RefreshData(); });
+    private void SignOut(object sender, RoutedEventArgs e) => Run(() => { admin.SignOut(); OverviewText.Text = ""; UsersText.Text = ""; ActivityList.ItemsSource = null; });
+    private void Refresh(object sender, RoutedEventArgs e) => Run(RefreshData);
+    private void RefreshData()
+    {
+        var overview = admin.Overview();
+        OverviewText.Text = $"Windows SID: {overview.ActorSid}\nSession remaining: {overview.SessionRemaining:mm\\:ss}\nDevelopment DB integrity: {overview.DatabaseIntegrity}\nCurrent process memory: {overview.ProcessWorkingSetBytes:N0} bytes\nTallyPrime: {overview.TallyPrimeEntitlement}\nOriginal application: {overview.OriginalApplicationStatus}";
+        UsersText.Text = admin.UserManagementGuidance();
+    }
+    private void SaveNote(object sender, RoutedEventArgs e) => Run(() => admin.UpdateSetting("diagnosticNote", Note.Text));
+    private void TestBackup(object sender, RoutedEventArgs e) => Run(() => admin.TestBackupRestore(System.IO.Path.Combine(dataDirectory, $"{Guid.NewGuid():N}.test-backup.db")));
+    private void RefreshActivity(object sender, RoutedEventArgs e) => Run(() => ActivityList.ItemsSource = admin.Activity().Select(x => $"{x.At:O} | {x.ActorSid} | {x.Action} | {x.Outcome}").ToArray());
+}
